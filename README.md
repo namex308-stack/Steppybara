@@ -1,18 +1,10 @@
-<div align="center">
-  <img src="docs/assets/hero-banner.png" alt="Steppybara — Offline Bilingual Walking Companion for Android" width="100%" />
+# Steppybara (STEPPYBARA)
 
-  <h1>Steppybara (STEPPYBARA)</h1>
-  <p>
-    <strong>Offline, privacy-first English &amp; Arabic walking companion for Android powered by Health Connect and Room.</strong>
-  </p>
+![Steppybara — Offline Bilingual Walking Companion for Android](docs/assets/hero-banner.png)
 
-  <p>
-    <a href="https://namex308-stack.github.io/Steppybara/">Live Showcase (GitHub Pages)</a> •
-    <a href="docs/assets/steppybara-demo.mp4">Watch Walkthrough Video (MP4)</a> •
-    <a href="https://namex308-stack.github.io/Steppybara/privacy.html">Privacy Policy</a> •
-    <a href="FINAL_PRE_RELEASE_AUDIT.md">Pre-Release Audit</a>
-  </p>
-</div>
+**Offline, privacy-first English & Arabic walking companion for Android powered by Health Connect and Room.**
+
+[Live Showcase (GitHub Pages)](https://namex308-stack.github.io/Steppybara/) • [Watch Walkthrough Video (MP4)](docs/assets/steppybara-demo.mp4) • [Privacy Policy](https://namex308-stack.github.io/Steppybara/privacy.html) • [Pre-Release Audit](FINAL_PRE_RELEASE_AUDIT.md)
 
 ---
 
@@ -28,14 +20,9 @@ Fully localized in **English and Arabic (complete RTL layout)** with consistent 
 
 ## How to Use Steppybara (Walkthrough)
 
-<div align="center">
-  <a href="docs/assets/steppybara-demo.mp4" title="Open full 1280x720 MP4 walkthrough video">
-    <img src="docs/assets/steppybara-demo.gif" alt="Steppybara 4-step interactive walkthrough animation" width="760" />
-  </a>
-  <p>
-    <em>Animated walkthrough built from Steppybara's UI screens, palette, and artwork. <a href="docs/assets/steppybara-demo.mp4">Click to view or download the 1280×720 MP4 video</a>.</em>
-  </p>
-</div>
+[![Steppybara 4-step interactive walkthrough animation](docs/assets/steppybara-demo.gif)](docs/assets/steppybara-demo.mp4 "Open full 1280x720 MP4 walkthrough video")
+
+*Animated walkthrough built from Steppybara's UI screens, palette, and artwork. [Click to view or download the 1280×720 MP4 video](docs/assets/steppybara-demo.mp4).*
 
 1. **Connect Health Connect Offline** — Pick **English** or **Arabic (full RTL)**, name your companion, set your daily goal (`1,000–30,000` steps), and grant read-only `READ_STEPS` permission to import up to 30 days of existing step history into your local Room database.
 2. **Walk & Watch Real-Time Poses** — Steppybara's `MotionCadenceAnalyzer` listens to your accelerometer *strictly* for smooth Walk / Run / Rest companion animations while open, never fabricating or adding steps. **Health Connect** remains the sole authoritative step source.
@@ -48,7 +35,7 @@ Fully localized in **English and Arabic (complete RTL layout)** with consistent 
 
 | Onboarding (`EN / AR`) | Today Hub | Evolution & Keepsakes | 30-Day Journey |
 | :---: | :---: | :---: | :---: |
-| <img src="docs/assets/screen-onboarding.png" alt="Bilingual Onboarding" width="210" /> | <img src="docs/assets/screen-today.png" alt="Today Screen with Celebration" width="210" /> | <img src="docs/assets/screen-evolution.png" alt="Evolution Stages & Keepsakes" width="210" /> | <img src="docs/assets/screen-journey.png" alt="30-Day Journey & Heatmap" width="210" /> |
+| ![Bilingual Onboarding](docs/assets/screen-onboarding.png) | ![Today Screen with Celebration](docs/assets/screen-today.png) | ![Evolution Stages & Keepsakes](docs/assets/screen-evolution.png) | ![30-Day Journey & Heatmap](docs/assets/screen-journey.png) |
 
 ---
 
