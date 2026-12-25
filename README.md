@@ -16,6 +16,16 @@
 
 ---
 
+## About Steppybara
+
+**Steppybara** is a calm, offline-first **Android step counter and virtual pet walking companion** built with **Kotlin**, **Jetpack Compose**, **Material 3**, **Room (SQLite)**, and **Android Health Connect**. Designed for people who want gentle daily movement without subscriptions, ads, accounts, or cloud tracking, Steppybara turns real steps into permanent progress with an expressive capybara companion that evolves across **8 non-regressing stages** (0 to 5,000,000 lifetime steps).
+
+Fully localized in **English and Arabic (complete RTL layout)** with consistent Western numerals (`0–9`), Steppybara reads daily and 30-day step totals strictly from Health Connect (`READ_STEPS`, foreground only) and uses the phone's accelerometer solely for smooth real-time Walk, Run, and Rest animations—never fabricating or adding steps. With **zero `INTERNET` permission** and `allowBackup="false"`, every step, badge, keepsake, and preference stays privately on your device.
+
+**Keywords:** `android`, `kotlin`, `jetpack-compose`, `material-3`, `health-connect`, `step-counter`, `pedometer`, `walking-app`, `virtual-pet`, `capybara`, `fitness-tracker`, `offline-first`, `privacy-first`, `room-database`, `workmanager`, `arabic-rtl`, `bilingual`, `localization`, `wellness`, `accessibility`
+
+---
+
 ## How to Use Steppybara (Walkthrough)
 
 <div align="center">
