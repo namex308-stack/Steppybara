@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Steppybara — Offline Bilingual Walking Companion for Android</title>
+  <meta name="description" content="Steppybara is an offline, privacy-first English & Arabic walking companion powered by Android Health Connect and Room. Evolve your capybara across 8 permanent stages." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="./" class="brand">
+        <span class="brand-mark" aria-hidden="true">🍊</span>
+        <span>Steppybara</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#walkthrough">
+          <span data-lang="en">How to Use</span>
+          <span data-lang="ar">طريقة الاستخدام</span>
+        </a>
+        <a href="#screens">
+          <span data-lang="en">Screens</span>
+          <span data-lang="ar">الشاشات</span>
+        </a>
+        <a href="#evolution">
+          <span data-lang="en">8 Stages</span>
+          <span data-lang="ar">8 مراحل</span>
+        </a>
+        <a href="#privacy">
+          <span data-lang="en">Privacy</span>
+          <span data-lang="ar">الخصوصية</span>
+        </a>
+        <a href="privacy.html">
+          <span data-lang="en">Privacy Policy</span>
+          <span data-lang="ar">سياسة الخصوصية</span>
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="langToggle" class="lang-btn" type="button" aria-label="Switch language between English and Arabic">
+          <span data-lang="en">العربية (RTL)</span>
+          <span data-lang="ar">English (LTR)</span>
+        </button>
+        <a class="btn-primary" href="https://github.com/namex308-stack/Steppybara" target="_blank" rel="noopener noreferrer">
+          <span data-lang="en">GitHub Repo</span>
+          <span data-lang="ar">المستودع</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill-badge">
+            <span data-lang="en">Offline Android Companion • Health Connect • Room DB</span>
+            <span data-lang="ar">رفيق مشي يعمل دون إنترنت • Health Connect • قاعدة بيانات محلية</span>
+          </div>
+
+          <h1 data-lang="en">Walk together.<br />Grow your capybara.</h1>
+          <h1 data-lang="ar">امشِ كل يوم.<br />وطوّر رفيقك الكابيبارا.</h1>
+
+          <p class="hero-subtitle" data-lang="en">
+            Steppybara turns your daily Health Connect steps into a joyful bilingual (English &amp; Arabic) companion experience with celebratory bounce animations, confetti particles, and 8 permanent evolution stages — with zero internet permission and zero accounts.
+          </p>
+          <p class="hero-subtitle" data-lang="ar">
+            يحوّل Steppybara خطواتك اليومية من Health Connect إلى تجربة مبهجة ثنائية اللغة (العربية والإنجليزية) مع رسوم احتفالية، وجزيئات ملونة عند تحقيق الهدف، و8 مراحل تطور دائمة — دون إنترنت ودون أي حساب.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn-primary" href="#walkthrough">
+              <span data-lang="en">Watch Walkthrough</span>
+              <span data-lang="ar">شاهد شرح الاستخدام</span>
+            </a>
+            <a class="btn-secondary" href="https://github.com/namex308-stack/Steppybara" target="_blank" rel="noopener noreferrer">
+              <span data-lang="en">View Source on GitHub</span>
+              <span data-lang="ar">تصفح الكود على GitHub</span>
+            </a>
+          </div>
+
+          <div class="trust-row">
+            <span class="trust-item"><span class="trust-dot"></span> <span data-lang="en">Zero INTERNET permission</span><span data-lang="ar">دون صلاحية إنترنت</span></span>
+            <span class="trust-item"><span class="trust-dot"></span> <span data-lang="en">Health Connect READ_STEPS only</span><span data-lang="ar">قراءة الخطوات فقط</span></span>
+            <span class="trust-item"><span class="trust-dot"></span> <span data-lang="en">8 Permanent Stages (0–5M)</span><span data-lang="ar">8 مراحل دائمة (0–5 ملايين)</span></span>
+          </div>
+        </div>
+
+        <div class="hero-media-card">
+          <img
+            src="assets/hero-banner.png"
+            alt="Steppybara showcase banner featuring the capybara companion in Stand, Walk, Flex, and Rest poses"
+            width="1400"
+            height="720"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Video Walkthrough -->
+    <section id="walkthrough" class="band alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-lang="en">How to Use Steppybara</h2>
+          <h2 data-lang="ar">كيف تستخدم Steppybara</h2>
+          <p data-lang="en">
+            Watch the 4-step walkthrough below covering onboarding, live accelerometer-driven visual motion, celebratory goal milestones, and 8 permanent evolution stages.
+          </p>
+          <p data-lang="ar">
+            شاهد العرض التوضيحي المكون من 4 خطوات للإعداد الأولي، الحركة التفاعلية أثناء المشي، الاحتفال بتحقيق الهدف اليومي، ومراحل التطور الثماني.
+          </p>
+        </div>
+
+        <div class="demo-layout">
+          <div class="video-frame">
+            <video controls playsinline preload="metadata" poster="assets/video-poster.png">
+              <source src="assets/steppybara-demo.mp4" type="video/mp4" />
+              <img src="assets/steppybara-demo.gif" alt="Steppybara 4-step animated walkthrough preview" />
+            </video>
+            <div class="video-caption">
+              <span data-lang="en">Animated feature walkthrough (MP4, 1280×720) • Built from Steppybara UI assets</span>
+              <span data-lang="ar">عرض مرئي تفاعلي للميزات (MP4 بدقة 1280×720)</span>
+              <a href="assets/steppybara-demo.mp4" download>
+                <span data-lang="en">Download MP4</span>
+                <span data-lang="ar">تنزيل الفيديو</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="steps-list">
+            <article class="step-card">
+              <div class="step-num">1</div>
+              <div>
+                <h3 data-lang="en">Connect Health Connect Offline</h3>
+                <h3 data-lang="ar">اربط Health Connect دون اتصال</h3>
+                <p data-lang="en">Pick English or Arabic (full RTL), name your companion, set a daily goal (1,000–30,000 steps), and import up to 30 days of existing step history.</p>
+                <p data-lang="ar">اختر العربية أو الإنجليزية، سمّ رفيقك، حدد هدفك اليومي (1,000–30,000 خطوة)، واستورد سجل آخر 30 يوماً محلياً.</p>
+              </div>
+            </article>
+
+            <article class="step-card">
+              <div class="step-num">2</div>
+              <div>
+                <h3 data-lang="en">Walk &amp; Watch Real-Time Poses</h3>
+                <h3 data-lang="ar">امشِ وشاهد حركة الكابيبارا</h3>
+                <p data-lang="en">Your phone's accelerometer drives smooth Walk, Run, and Rest poses strictly for visual animation while Health Connect remains the sole step counter.</p>
+                <p data-lang="ar">يحرّك مستشعر التسارع وضعية المشي أو الجري بصرياً فقط، بينما يبقى Health Connect المصدر الوحيد الموثوق لعدد الخطوات.</p>
+              </div>
+            </article>
+
+            <article class="step-card">
+              <div class="step-num">3</div>
+              <div>
+                <h3 data-lang="en">Celebrate Goal &amp; Stage Milestones</h3>
+                <h3 data-lang="ar">احتفل بتحقيق الأهداف والمراحل</h3>
+                <p data-lang="en">Reaching 100% of your daily goal or unlocking a new evolution stage triggers multi-beat elastic bounce animations, confetti ribbons, stars, and halo bursts.</p>
+                <p data-lang="ar">عند بلوغ 100% من هدفك اليومي أو فتح مرحلة جديدة، يحتفل الكابيبارا بارتداد مرن وجزيئات ونجوم ملونة مع بطاقات مشاركة 4:5.</p>
+              </div>
+            </article>
+
+            <article class="step-card">
+              <div class="step-num">4</div>
+              <div>
+                <h3 data-lang="en">Track 30-Day Heatmap &amp; Badges</h3>
+                <h3 data-lang="ar">تابع خريطة الـ 30 يوماً والأوسمة</h3>
+                <p data-lang="en">Inspect 7-day charts, 30-day activity heatmaps, streaks, and equip permanent keepsake accessories inside your offline Room database.</p>
+                <p data-lang="ar">تصفح الرسوم البيانية لآخر 7 أيام وخريطة النشاط لـ 30 يوماً والأوسمة، وزيّن رفيقك بالإكسسوارات الدائمة.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- App Screens Gallery -->
+    <section id="screens" class="band">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-lang="en">Inside the Application</h2>
+          <h2 data-lang="ar">جولة داخل شاشات التطبيق</h2>
+          <p data-lang="en">
+            Four focused screens crafted in Jetpack Compose &amp; Material 3 with accessible 48dp touch targets and Reduce Motion support.
+          </p>
+          <p data-lang="ar">
+            أربع شاشات مصممة بـ Jetpack Compose وMaterial 3 مع دعم كامل للوصول وتقليل الحركة عند التفعيل.
+          </p>
+        </div>
+
+        <div class="screens-grid">
+          <article class="screen-card">
+            <img src="assets/screen-onboarding.png" alt="Steppybara Onboarding screen showing bilingual setup and Health Connect 30-day import" width="600" height="1200" />
+            <h3 data-lang="en">Bilingual Onboarding</h3>
+            <h3 data-lang="ar">إعداد ثنائي اللغة</h3>
+            <p data-lang="en">Instant EN/AR switcher, goal slider, tone personalization, and one-tap 30-day Health Connect import.</p>
+            <p data-lang="ar">تبديل فوري بين العربية والإنجليزية، تحديد الهدف اليومي، واستيراد 30 يوماً من الخطوات.</p>
+          </article>
+
+          <article class="screen-card">
+            <img src="assets/screen-today.png" alt="Steppybara Today screen showing daily step count, celebration particles, and action buttons" width="600" height="1200" />
+            <h3 data-lang="en">Today Companion Hub</h3>
+            <h3 data-lang="ar">الشاشة الرئيسية (اليوم)</h3>
+            <p data-lang="en">Live daily progress ring, tap-to-pet interaction, goal bounce &amp; particle celebration, and offline 4:5 share cards.</p>
+            <p data-lang="ar">عدّاد الهدف اليومي، تفاعل اللمس مع الرفيق، احتفال الجزيئات، وتصدير بطاقة مشاركة دون إنترنت.</p>
+          </article>
+
+          <article class="screen-card">
+            <img src="assets/screen-evolution.png" alt="Steppybara Evolution screen showing Golden Meadow stage and permanent keepsake accessories" width="600" height="1200" />
+            <h3 data-lang="en">Evolution &amp; Keepsakes</h3>
+            <h3 data-lang="ar">التطور والإكسسوارات</h3>
+            <p data-lang="en">Track lifetime steps from 0 to 5,000,000 and equip unlocked keepsakes like Sprout, Yuzu, Blossom, Scarf, Gold Halo, Starlight, and Crown.</p>
+            <p data-lang="ar">تقدّم دائم من 0 إلى 5,000,000 خطوة مع إكسسوارات مجانية تُفتح تلقائياً ولا تُفقد أبداً.</p>
+          </article>
+
+          <article class="screen-card">
+            <img src="assets/screen-journey.png" alt="Steppybara Journey screen showing streak days, 7-day bar chart, and 30-day activity heatmap" width="600" height="1200" />
+            <h3 data-lang="en">30-Day Journey &amp; Badges</h3>
+            <h3 data-lang="ar">رحلة الـ 30 يوماً والأوسمة</h3>
+            <p data-lang="en">7-day bar chart, 30-day activity heatmap, current streak counter, and permanent milestone achievements.</p>
+            <p data-lang="ar">رسم بياني أسبوعي، خريطة حرارية لـ 30 يوماً، عدّاد سلسلة الأيام المتواصلة، والأوسمة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 Permanent Evolution Stages -->
+    <section id="evolution" class="band alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="pill-badge gold">
+            <span data-lang="en">Permanent Progression • Zero Regression</span>
+            <span data-lang="ar">تقدم دائم • لا يتراجع أبداً</span>
+          </div>
+          <h2 data-lang="en">8 Permanent Evolution Stages</h2>
+          <h2 data-lang="ar">8 مراحل تطور دائمة</h2>
+          <p data-lang="en">
+            Every real step recorded in Health Connect builds toward your lifetime milestone. Unlocked stages and accessories remain yours permanently.
+          </p>
+          <p data-lang="ar">
+            كل خطوة حقيقية في Health Connect تُضاف إلى رصيدك التراكمي الدائم. المراحل والإكسسوارات المفتوحة تبقى معك للأبد.
+          </p>
+        </div>
+
+        <div class="stages-grid">
+          <article class="stage-card">
+            <div class="stage-meta"><span class="stage-num">Stage 1</span><span class="stage-steps">0 steps</span></div>
+            <h3>Little Pebble</h3>
+            <p data-lang="en">Cozy beginnings with your newborn companion in its Natural look.</p>
+            <p data-lang="ar">البداية الدافئة مع رفيقك الصغير بمظهره الطبيعي.</p>
+          </article>
+
+          <article class="stage-card">
+            <div class="stage-meta"><span class="stage-num">Stage 2</span><span class="stage-steps">25,000 steps</span></div>
+            <h3>Curious Walker</h3>
+            <p data-lang="en">Finds its stride and permanently unlocks the Sprout keepsake.</p>
+            <p data-lang="ar">يكتسب إيقاعه الأول في المشي ويفتح برعم الزينة.</p>
+          </article>
+
+          <article class="stage-card">
+            <div class="stage-meta"><span class="stage-num">Stage 3</span><span class="stage-steps">100,000 steps</span></div>
+            <h3>Park Stroller</h3>
+            <p data-lang="en">Unlocks the classic Yuzu keepsake as daily walks turn into a lasting habit.</p>
+            <p data-lang="ar">يفتح اليوسفي الكلاسيكي مع ترسخ عادة المشي اليومي.</p>
+          </article>
+
+          <article class="stage-card">
+            <div class="stage-meta"><span class="stage-num">Stage 4</span><span class="stage-steps">250,000 steps</span></div>
+            <h3>Happy Trotter</h3>
+            <p data-lang="en">Unlocks the Blossom keepsake on neighborhood trails, parks, and morning routes.</p>
+            <p data-lang="ar">يفتح الزهرة عبر المسارات اليومية والحدائق.</p>
+          </article>
+
+          <article class="stage-card">
+            <div class="stage-meta"><span class="stage-num">Stage 5</span><span class="stage-steps">500,000 steps</span></div>
+            <h3>Trail Hiker</h3>
+            <p data-lang="en">Unlocks the Scarf keepsake and celebrates steady half-million momentum.</p>
+            <p data-lang="ar">يفتح الوشاح مع بلوغ نصف مليون خطوة.</p>
+          </article>
+
+          <article class="stage-card">
+            <div class="stage-meta"><span class="stage-num">Stage 6</span><span class="stage-steps">1,000,000 steps</span></div>
+            <h3>Strong Strider</h3>
+            <p data-lang="en">One million real steps! Unlocks the radiant Gold Halo keepsake.</p>
+            <p data-lang="ar">مليون خطوة حقيقية! يفتح الهالة الذهبية.</p>
+          </article>
+
+          <article class="stage-card">
+            <div class="stage-meta"><span class="stage-num">Stage 7</span><span class="stage-steps">2,000,000 steps</span></div>
+            <h3>Trailblazer</h3>
+            <p data-lang="en">Unlocks the Starlight keepsake after two million consistent footsteps.</p>
+            <p data-lang="ar">يفتح النجوم بعد مليوني خطوة مستمرة.</p>
+          </article>
+
+          <article class="stage-card">
+            <div class="stage-meta"><span class="stage-num">Stage 8</span><span class="stage-steps">5,000,000 steps</span></div>
+            <h3>Legend of the Path</h3>
+            <p data-lang="en">The pinnacle 5M-step companion crowned with the permanent Crown keepsake.</p>
+            <p data-lang="ar">المرحلة الأسطورية النهائية مع التاج الدائم.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture & Privacy -->
+    <section id="privacy" class="band">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-lang="en">Privacy &amp; Engineering Guarantees</h2>
+          <h2 data-lang="ar">ضمانات الخصوصية والهندسة</h2>
+          <p data-lang="en">
+            Audited against Google Play Health Connect Limited Use policies and offline-by-design standards.
+          </p>
+          <p data-lang="ar">
+            مصمم للعمل دون اتصال بالكامل وفق سياسات الخصوصية واستخدام بيانات Health Connect المحدود.
+          </p>
+        </div>
+
+        <div class="cards-3">
+          <article class="feature-card">
+            <span class="feature-tag">Health Connect</span>
+            <h3 data-lang="en">Authoritative Steps Only</h3>
+            <h3 data-lang="ar">Health Connect فقط للخطوات</h3>
+            <p data-lang="en">Uses foreground <code>READ_STEPS</code> exclusively. Accelerometer motion cadence drives Walk/Run/Rest animations visually and never fabricates step counts.</p>
+            <p data-lang="ar">يستخدم صلاحية <code>READ_STEPS</code> في الواجهة فقط. مستشعر التسارع للرسوم المتحركة البصرية ولا يضيف خطوات وهمية مطلقاً.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-tag gold">Offline First</span>
+            <h3 data-lang="en">Zero Internet &amp; Zero Backup</h3>
+            <h3 data-lang="ar">دون إنترنت ودون نسخ سحابي</h3>
+            <p data-lang="en">No <code>INTERNET</code> permission, no analytics SDKs, no ads, and <code>android:allowBackup="false"</code>. All state lives privately in local Room SQLite (<code>steppybara.db</code>).</p>
+            <p data-lang="ar">لا توجد صلاحية إنترنت أو إعلانات أو تتبع، مع تعطيل النسخ الاحتياطي التلقائي وحفظ البيانات محلياً في قاعدة Room.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-tag">Bilingual &amp; A11y</span>
+            <h3 data-lang="en">Arabic RTL &amp; Western 0–9</h3>
+            <h3 data-lang="ar">عربي كامل RTL مع أرقام 0–9</h3>
+            <p data-lang="en">Complete English &amp; Arabic strings with smooth RTL mirroring, consistent Western digits (0–9), WorkManager optional daily reminders, and TalkBack labels.</p>
+            <p data-lang="ar">دعم كامل للاتجاه من اليمين إلى اليسار، أرقام 0–9 واضحة، تذكيرات يومية اختيارية، وتوافق مع قارئ الشاشة.</p>
+          </article>
+        </div>
+
+        <div style="margin-top: 32px;" class="clone-box">
+          <div>
+            <h3 data-lang="en">Clone &amp; Build Locally</h3>
+            <h3 data-lang="ar">انسخ المشروع وابنه محلياً</h3>
+            <p data-lang="en">Open-source Kotlin + Jetpack Compose project with Robolectric unit tests.</p>
+            <p data-lang="ar">مشروع مفتوح المصدر بـ Kotlin وJetpack Compose مع اختبارات Robolectric.</p>
+          </div>
+          <code class="clone-cmd">gh repo clone namex308-stack/Steppybara</code>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Steppybara</strong> — <code>com.aistudio.steppybara.capywl</code> • Apache / MIT Project Showcase
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://github.com/namex308-stack/Steppybara" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+        <a href="assets/steppybara-demo.mp4">Demo Video (MP4)</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var btn = document.getElementById("langToggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var next = html.getAttribute("lang") === "ar" ? "en" : "ar";
+        html.setAttribute("lang", next);
+        html.setAttribute("dir", next === "ar" ? "rtl" : "ltr");
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "STEPPYBARA",
+  "description": "Offline bilingual EN/AR walking companion that grows and evolves your friendly capybara with real Health Connect steps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

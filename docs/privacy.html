@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Steppybara</title>
+  <meta name="description" content="Steppybara Privacy Policy and Android Health Connect Limited Use disclosure." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="./" class="brand">
+        <span class="brand-mark" aria-hidden="true">🍊</span>
+        <span>Steppybara</span>
+      </a>
+      <div class="nav-actions">
+        <a class="btn-secondary" href="./">Back to Showcase</a>
+        <a class="btn-primary" href="https://github.com/namex308-stack/Steppybara" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article class="policy-wrap">
+      <h1>Privacy Policy — Steppybara</h1>
+      <div class="policy-meta">
+        <strong>Effective Date:</strong> December 22, 2026<br />
+        <strong>Application Name:</strong> Steppybara (<code>STEPPYBARA</code>)<br />
+        <strong>Android Package / Application ID:</strong> <code>com.aistudio.steppybara.capywl</code><br />
+        <strong>Version:</strong> 1.0 (<code>versionCode = 1</code>)<br />
+        <strong>Hosted Policy URL:</strong> <code>https://namex308-stack.github.io/Steppybara/privacy.html</code><br />
+        <strong>Developer / Contact Email:</strong> <code>[REPLACE_WITH_DEVELOPER_SUPPORT_EMAIL]</code>
+      </div>
+
+      <h2>1. Summary</h2>
+      <p>
+        Steppybara is an <strong>offline, on-device</strong> bilingual (English and Arabic) walking companion built with Kotlin, Jetpack Compose, Room (SQLite), and Android Health Connect.
+      </p>
+      <ul>
+        <li><strong>No accounts or sign-in.</strong></li>
+        <li><strong>No servers or cloud storage.</strong></li>
+        <li><strong>No <code>INTERNET</code> permission in the Android manifest.</strong></li>
+        <li><strong>No advertising, analytics, tracking, or telemetry SDKs.</strong></li>
+        <li><strong>No in-app purchases or payment systems.</strong></li>
+        <li><strong>Android Auto Backup and device transfer are explicitly disabled</strong> (<code>android:allowBackup="false"</code>, with all domains excluded in <code>backup_rules.xml</code> and <code>data_extraction_rules.xml</code>).</li>
+      </ul>
+
+      <h2>2. Data We Access</h2>
+      <ul>
+        <li>
+          <strong>Health Connect Step Counts (<code>android.permission.health.READ_STEPS</code>):</strong>
+          Read-only, foreground only. Steppybara does not write data to Health Connect, does not request background health reading (<code>READ_HEALTH_DATA_IN_BACKGROUND</code>), and does not request extended history beyond 30 days (<code>READ_HEALTH_DATA_HISTORY</code>). Aggregated step counts (<code>StepsRecord.COUNT_TOTAL</code>) are read for today, the last 5 minutes (for active walking animations while open), and the last 30 days (during onboarding import).
+        </li>
+        <li>
+          <strong>User-Entered Local Preferences &amp; Companion Profile:</strong>
+          Custom capybara name, language (<code>en</code>/<code>ar</code>), daily step goal (1,000–30,000), preferred walking window, cheer style, walking motive, companion personality, equipped keepsake accessory, and notification/sound/haptics preferences.
+        </li>
+        <li>
+          <strong>Optional Notifications (<code>android.permission.POST_NOTIFICATIONS</code>):</strong>
+          Requested only on Android 13+ if you enable the daily walking reminder. Scheduled locally via <code>WorkManager</code> (at most 1 notification per day, skipped if your goal is reached or Quiet mode is selected) and never includes step counts or health metrics.
+        </li>
+        <li>
+          <strong>Tactile Feedback (<code>android.permission.VIBRATE</code>):</strong>
+          Normal install-time permission used strictly for optional haptic feedback.
+        </li>
+      </ul>
+
+      <h2>3. How Data Is Stored</h2>
+      <p>
+        All data is stored exclusively on your device in a private Room/SQLite database named <code>steppybara.db</code> (<code>profile</code>, <code>daily_steps</code>, <code>achievements</code>, and <code>settings</code> tables), with cloud backup and device transfer disabled.
+      </p>
+
+      <h2>4. Data Sharing &amp; Export</h2>
+      <p>
+        Steppybara never sells, rents, uploads, or transfers your personal or Health Connect data. Only when you tap <strong>Share</strong>, Steppybara renders a temporary 1080×1350 PNG inside its private cache (<code>cacheDir/share_cards/steppybara_moment.png</code>) and passes it via a zero-permission <code>FileProvider</code> to the Android system Share Sheet.
+      </p>
+
+      <h2>5. Health Connect Limited Use Disclosure</h2>
+      <p>Steppybara adheres to the Health Connect Permissions policy, including Limited Use requirements:</p>
+      <ul>
+        <li>Step count data is used solely for user-facing walking companion features inside Steppybara.</li>
+        <li>Step count data is never transferred to third parties, data brokers, advertising platforms, or remote servers.</li>
+        <li>Step count data is never used for advertising or creditworthiness/lending.</li>
+        <li>Humans do not read your step data; the developer has zero access to it.</li>
+      </ul>
+
+      <h2>6. Your Controls &amp; Data Deletion</h2>
+      <ul>
+        <li><strong>Revoke Health Connect access:</strong> Android Settings → Health Connect → App permissions → Steppybara → disable Steps.</li>
+        <li><strong>Delete all local data:</strong> Android Settings → Apps → Steppybara → Storage &amp; cache → Clear storage, or uninstall the app.</li>
+      </ul>
+
+      <h2>7. Wellness Disclaimer &amp; Children's Privacy</h2>
+      <p>
+        Steppybara is a wellness and motivation companion, not a medical device. It does not diagnose, treat, cure, or prevent any disease. Steppybara operates strictly offline and transmits no data off-device.
+      </p>
+
+      <h2 dir="rtl" lang="ar">ملخص سياسة الخصوصية (العربية)</h2>
+      <ul dir="rtl" lang="ar">
+        <li><strong>يعمل التطبيق دون اتصال بالإنترنت بالكامل:</strong> لا يطلب التطبيق صلاحية <code>INTERNET</code> ولا يحتوي على خوادم أو حسابات أو إعلانات أو تتبع.</li>
+        <li><strong>بيانات الخطوات (<code>READ_STEPS</code>):</strong> قراءة فقط وفي الواجهة من Health Connect لتشغيل رفيق المشي وحساب المراحل والأوسمة.</li>
+        <li><strong>التخزين المحلي:</strong> تُحفظ البيانات محلياً فقط في <code>steppybara.db</code> مع تعطيل النسخ الاحتياطي السحابي ونقل البيانات.</li>
+        <li><strong>حذف البيانات:</strong> عبر مسح التخزين في إعدادات التطبيق أو إزالة التثبيت لحذف جميع البيانات فوراً.</li>
+      </ul>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>Steppybara</strong> — Privacy Policy</div>
+      <div class="footer-links">
+        <a href="./">Showcase Home</a>
+        <a href="https://github.com/namex308-stack/Steppybara" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
